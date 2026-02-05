@@ -1,0 +1,3 @@
+Specimen image volumes may in principle be any valid Neuroglancer data layer source.  However, the portal does make some assumptions for the default Neuroglancer state.  This has worked to give a reasonable initial appearance for the specimen image volumes used to date.  This may need to be revisited if the specimen image volumes become more diverse.
+
+The location of data layer and associated metadata must be specified for the Specimen via the Specimen table or through the [[Specimen Metadata]] import file (coming n/a at the moment, part of a pending update).
